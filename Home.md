@@ -8,6 +8,7 @@ Projects we can't do:
 - Flickr
 - OKCupid
 - Robinhood
+- Medium
 
 Planning link:
 ```
