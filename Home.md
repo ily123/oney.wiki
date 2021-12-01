@@ -7,3 +7,9 @@ Projects we can't do:
 - Airbnb
 - Flickr
 
+Planning, Wednesday:
+- Choose Project
+- Feature List
+- User Stories	
+
+---
