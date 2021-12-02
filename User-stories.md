@@ -58,3 +58,9 @@
 - All users can enter product name into the search bar
   - When they press enter, the search is executed on the backend, and the user is presented with a list of items that match the search query.
   - Items are presented just like card on the main page, and you can click on a card to be take to the item's page
+
+### Bonus: Category
+- On the splash page, there are links to the category pages.
+  - Clicking the category card/link takes you to a list of products of that category
+- Category is also one of the fields in the ADD ITEM form
+- There are going to be just 6 categories
