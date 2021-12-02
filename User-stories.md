@@ -1,10 +1,3 @@
-1. Product Listings
-  - [READ] Show list of products
-  - [Create] Users log in to create item listing for sale
-  - [Update] Users log in to edit their item listing
-  - [Delete] Users log in to delete items 
-
-
 
 ### Splash page / Home page
 
@@ -16,6 +9,7 @@
 
 
 ### Authentication
+
 #### Sign-Up
  - As a logged out user, I want to see the sign-up button prominently displayed on the top of the page
    - [ ] Have a button in the top-right nav bar
@@ -49,5 +43,20 @@
       - [ ] redirect to the home page
 
 ### Product Listing
+- All users can view the products
+ - selected products on the homepage (10-20 items) 
+ - all items belonging a CATEGORY on separate page, as a list or table
+- Logged-in users can add a product so they can sell it
+ - Button on the navbar that says "SELL ITEM"
+   - Clicking on the link takes you to the page that has the SELL ITEM form
+   - The form contains all the fields for required information
+     - Name
+     - Price
+     - Image
+     - Description
+     - Category
+- Logged-in users can delete listed items
+  - On the product page, there should be a delete button?
+- Logged-in users can update listed items
+  - On the product page, there should be an edit button that takes you back to the pre-filled add form
 
-1. -in users
