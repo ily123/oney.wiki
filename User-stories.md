@@ -69,7 +69,27 @@
 ### Product Reviews
 - On the products page, the logged-in should be able to click on a button to add a review
   - A modal/form/etc show up where the user can enter their REVIEW + Rating, and can submit
-- For existing reviews, the users will be able to edit their own reviews
+- For existing reviews, the users will be able to edit & delete their own reviews
   - They click on an edit button, and are taken to a modal/form to edit the review
   - They can also click on the DELETE button to delete their review
 - All users can see reviews
+
+### Shopping Cart
+- There is a status icon for the shopping car in the NavBar
+  - The status icon displays the number of items in the cart
+  - Clicking on the icon will take you to the page dedicated to the shopping cart
+- The shopping cart page will have:
+  - List of items and their price/name/etc
+  - Total price of the purchase
+  - Fake checkout button that says "Thank you for your purchase" and nulls the cart
+- All users can add items to shopping cart from the product page
+- Users will be able to adjust number of items in cart  
+  - using +/- buttons next to the item name
+  - or using explicit input field
+  - DELETE the item (regardless of quantity) using a delete button
+
+### Search
+- All users should see a search bar below the navbar
+- All users can enter product name into the search bar
+  - When they press enter, the search is executed on the backend, and the user is presented with a list of items that match the search query.
+  - Items are presented just like card on the main page, and you can click on a card to be take to the item's page
