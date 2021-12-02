@@ -60,3 +60,16 @@
 - Logged-in users can update listed items
   - On the product page, there should be an edit button that takes you back to the pre-filled add form
 
+### Individual Product Page
+- Users should be able to see all the relevant information and buttons:
+  - Picture, price, description, etc
+  - Button to add to cart with field of QUANTITY
+- The page should also show reviews
+
+### Product Reviews
+- On the products page, the logged-in should be able to click on a button to add a review
+  - A modal/form/etc show up where the user can enter their REVIEW + Rating, and can submit
+- For existing reviews, the users will be able to edit their own reviews
+  - They click on an edit button, and are taken to a modal/form to edit the review
+  - They can also click on the DELETE button to delete their review
+- All users can see reviews
