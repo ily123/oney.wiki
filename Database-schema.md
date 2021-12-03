@@ -3,11 +3,13 @@
 
 ---
 
+**dbdiagram.io link**
+
 ```
 https://dbdiagram.io/d/61a9529c8c901501c0de476f
 ```
 
-dbdiagram.io string
+**dbdiagram.io string**
 
 ```
 Table Users as U {
