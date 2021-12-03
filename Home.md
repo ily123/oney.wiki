@@ -1,8 +1,7 @@
-# Name later
-Etsy for sustainable products!
+Welcome to Oney wiki!
 
+### Table of content
 
-Planning link:
-```
-https://elemental-surf-48f.notion.site/9b3aab9d9f604688957516deb904d4cf?v=ec9ac82be2eb4d648cf8ce7ca24e5e16
-```
+- [Features](https://github.com/ily123/rename_later_python_group/wiki/Features)
+- [Database schema](https://github.com/ily123/rename_later_python_group/wiki/Database-schema)
+- [User stories](https://github.com/ily123/rename_later_python_group/wiki/User-stories)
