@@ -1,4 +1,4 @@
-MVP features:
+### MVP features:
 
 **1. Product Listings**
   - [CREATE] Users log in to create item listing for sale
@@ -11,14 +11,16 @@ MVP features:
   - [READ] All users can read reviews
   - [UPDATE] Authenticated users can edit their reviews
   - [DELETE] Authenticated users can delete their reviews 
+
 **3. Shopping Cart**
   - [READ] List of items in cart
   - [UPDATE & DELETE] Users can add or remove items to cart
+
 **4. Search**
   - [READ] All users can search items by name
 
 
-Extra credit:
+### Bonus features (if time allows):
 
 1. Curated categories
   - Users can assign items to categories
