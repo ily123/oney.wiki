@@ -1,4 +1,4 @@
-Welcome to Oney wiki!
+Welcome to Oney wiki, an e-shop!
 
 ### Table of content
 
