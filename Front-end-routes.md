@@ -1,0 +1,6 @@
+- Splash page `/`
+- Category page `/category/categoryId`
+- Product page `/product/productId`
+- Add product page `/addproduct`
+- Edit product page `/product/productId/edit`
+- Shopping Cart page `/cart`
