@@ -19,3 +19,4 @@
 - `GET /user/:userId/cart` 
 - `PATCH /user/:userId/cart` 
 - `DELETE /user/:userId/cart`
+- `POST /user/:userId/cart`
