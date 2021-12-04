@@ -16,15 +16,15 @@
   - [READ] List of items in cart
   - [UPDATE & DELETE] Users can add or remove items to cart
 
-**4. Search**
-  - [READ] All users can search items by name
+
+**4. Curated categories**
+  - [READ] Users can search across categories
+  - [UPDATE] Users can assign items to categories
+
 
 
 ### Bonus features (if time allows):
-
-1. Curated categories
-  - Users can assign items to categories
-  - Users can search across categories
-
+1. Search
+  - [READ] All users can search items by name
 2. Favorites/Watchlist/Bookmark
   - List of favorited items
